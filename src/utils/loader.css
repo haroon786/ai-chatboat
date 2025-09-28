@@ -1,0 +1,37 @@
+/* Center loader overlay */
+
+[data-theme] .loader-dots {
+  background: var(--loader-bg);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  transition: background 0.3s;
+}
+
+
+[data-theme] .dot {
+  background: var(--loader-dot);
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  border-radius: 50%;
+  animation: bounce 0.6s infinite alternate;
+  transition: background 0.3s;
+}
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+@keyframes bounce {
+  to {
+    transform: translateY(-10px);
+  }
+}

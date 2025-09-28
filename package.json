@@ -3,13 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
+    "@ai-sdk/deepseek": "^1.0.20",
+    "@anthropic-ai/sdk": "^0.64.0",
+    "@google/genai": "^1.20.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.8.0",
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^13.5.0",
+    "openai": "^5.23.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-markdown": "^10.1.0",
     "react-scripts": "5.0.1",
+    "react-textarea-autosize": "^8.5.9",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
